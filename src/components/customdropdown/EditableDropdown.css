@@ -1,0 +1,116 @@
+.editable-dropdown{
+    position:relative;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+.dropdown-label{
+    font-weight:600;
+    color:#1c3d33;
+}
+
+.dropdown-button{
+
+    height:56px;
+
+    border: 1px solid #D4E0C8;
+
+    border-radius:30px;
+
+    background:#f6f8e8;
+
+    padding:0 20px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    cursor:pointer;
+
+    font-size:16px;
+    color: #1c3d33;                 /* add: text color */
+    font-weight: 500;               /* add: SM uses 500 */
+    transition: .2s;
+
+}
+
+.dropdown-button:hover {
+  background: #EDF3D6;            /* was: missing → add hover state */
+  border-color: #B5CFA0;
+}
+
+.dropdown-menu{
+
+    position:absolute;
+
+    top:80px;
+
+    width:100%;
+
+    background:#FDFDF8;
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    box-shadow:0 8px 24px rgba(28, 61, 51, 0.10);
+
+    border: 1px solid #D4E0C8;
+
+    z-index:999;
+
+}
+
+
+.dropdown-item{
+
+    padding:14px 20px;
+
+    cursor:pointer;
+
+    transition:.2s;
+
+    color: #1c3d33;
+
+}
+
+.dropdown-item:hover{
+
+    background:#f6f8e8;
+
+}
+
+.custom-option{
+
+    font-weight:600;
+
+    color: #4A7C59;
+
+}
+
+.custom-input{
+
+    height:56px;
+
+    border-radius:30px;
+
+    border:2px solid #4A7C59;
+
+    padding:0 18px;
+
+    font-size:16px;
+
+    outline:none;
+
+    color: #1c3d33;   
+                             /* add: text color */
+    background: #FDFDF8;
+
+}
+
+.custom-input:focus {
+  border-color: #1C3D33;         /* add: darker green on focus */
+}
